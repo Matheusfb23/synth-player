@@ -1,8 +1,8 @@
 {
   "com.synthplayer.tv": {
-    "versionCode": 3,
-    "versionName": "1.2",
-    "url": "https://github.com/Matheusfb23/synth-player/releases/download/v1.2-synth/synth-player.apk",
-    "notes": "Guia de programação nos canais, próximo episódio automático, senha para conteúdo adulto e áudio dublado automático."
+    "versionCode": 4,
+    "versionName": "1.3",
+    "url": "https://github.com/Matheusfb23/synth-player/releases/download/v1.3-synth/synth-player.apk",
+    "notes": "Novo app para celular, coleções na tela inicial, tela do filme com Continuar e Do início, lista de canais dentro do player, número do canal pelo controle e abertura muito mais rápida."
   }
 }
